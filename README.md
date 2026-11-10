@@ -22,6 +22,7 @@ $\color{#F07085}{\textsf{c+h}}$ $\color{#ec667c}{\textsf{is}}$ $\color{#C56074}{
 $\color{#F8EDED}{\textsf{i}}$ $\color{#EBD2D5}{\textsf{use}}$ $\color{#EBD2D5}{\textsf{slurs}}$ $\color{#dbb7bf}{\textsf{i}}$ $\color{#dbb7bf}{\textsf{can}}$ $\color{#dbb7bf}{\textsf{claim}}$ <br>
 $\color{#CEBDED}{\textsf{usually}}$ $\color{#BE9ACA}{\textsf{offtab , i'm}}$ $\color{#9A80AC}{\textsf{not ignoring}}$ $\color{#705F78}{\textsf{you}}$ <br>
 $\color{#F07085}{\textsf{pls}}$ $\color{#BC556E}{\textsf{interact}}$ <br>
+$\color{#F8EDED}{\textsf{very}}$ $\color{#EBD2D5}{\textsf{bad anxiety ,}}$ $\color{#EBD2D5}{\textsf{probably}}$ $\color{#dbb7bf}{\textsf{won't}}$ $\color{#dbb7bf}{\textsf{int}}$ $\color{#dbb7bf}{\textsf{first}}$ <br>
 </p>
 
 <p align="left">

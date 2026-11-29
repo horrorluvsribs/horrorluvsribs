@@ -33,4 +33,4 @@ $\color{#F8EDED}{\textsf{𝗏𝖾𝗋𝗒}}$ $\color{#EBD2D5}{\textsf{𝖻𝖺�
 
 <img align="center" img src="https://github.com/user-attachments/assets/786403ca-274c-46c7-b779-ed899c0aa5e9" alt="banner2" width="1000" height="250"/>
 
-<p align="center"> $\color{#F8EDED}\small{\textsf{art made by me}}$
+<p align="center"> $\color{#F8EDED}\small{\textsf{𝖺𝗋𝗍 𝗆𝖺𝖽𝖾 𝖻𝗒 𝗆𝖾}}$

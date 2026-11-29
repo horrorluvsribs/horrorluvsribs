@@ -6,7 +6,7 @@
 
 <img align="left" img src="https://github.com/user-attachments/assets/89907708-0d8a-4681-bb01-580da113e55f" width="300" height="auto">
 <p align="right"> <br>
-<p align="left"> $\color{#F8EDED}\huge{\mathfrak{𝖆𝖇𝖔𝖚𝖙}}$ $\color{#EBD2D5}\huge{\mathfrak{𝖒𝖊}}$ <br>
+<p align="left"> $\color{#F8EDED}\huge{\mathfrak{𝔞𝔟𝔬𝔲𝔱}}$ $\color{#EBD2D5}\huge{\mathfrak{𝔪𝔢}}$ <br>
 $\color{#CEBDED}{\textrm{sharing}}$ $\color{#BE9ACA}{\textrm{horror}}$ $\color{#9A80AC}{\textrm{yume}}$ <br>
 $\color{#F07085}{\textrm{ribbons}}$ $\color{#905D72}{\textrm{/}}$ $\color{#C56074}{\textrm{leo ,}}$ $\color{#BC556E}{\textrm{6}}$ $\color{#A9415B}{\textrm{teen}}$ <br>
 $\color{#F8EDED}{\textrm{autistic }}$ , $\color{#EBD2D5}{\textrm{ sp / so}}$ $\color{#C99AAF}{\textrm{584}}$ <br>
@@ -16,7 +16,7 @@ $\color{#F07085}{\textrm{usually}}$ $\color{#ec667c}{\textrm{in}}$ $\color{#C560
 </p>
 
 &nbsp;&nbsp;<img align="right" img src="https://github.com/user-attachments/assets/8491469a-7e9b-4adc-a45e-19e67bf01df7" width="300" height="auto"> <br>
-<br><p align="right"> &nbsp;&nbsp;<br><br> $\color{#F8EDED}\huge{\textsf{before}}$ $\color{#dbb7bf}\huge{\textsf{interacting}}$ <br>
+<br><p align="right"> &nbsp;&nbsp;<br><br> $\color{#F8EDED}\huge{\textsf{𝔟𝔢𝔣𝔬𝔯𝔢}}$ $\color{#dbb7bf}\huge{\textsf{𝔦𝔫𝔱𝔢𝔯𝔞𝔠𝔱𝔦𝔫𝔤}}$ <br>
 $\color{#CEBDED}{\textsf{i'm}}$ $\color{#BE9ACA}{\textsf{neurodivergent}}$ $\color{#9A80AC}{\textsf{please use}}$ $\color{#705F78}{\textsf{tonetags}}$ <br>
 $\color{#F07085}{\textsf{c+h}}$ $\color{#ec667c}{\textsf{is}}$ $\color{#C56074}{\textsf{encouraged}}$ <br>
 $\color{#F8EDED}{\textsf{i}}$ $\color{#EBD2D5}{\textsf{use}}$ $\color{#EBD2D5}{\textsf{slurs}}$ $\color{#dbb7bf}{\textsf{i}}$ $\color{#dbb7bf}{\textsf{can}}$ $\color{#dbb7bf}{\textsf{claim}}$ <br>

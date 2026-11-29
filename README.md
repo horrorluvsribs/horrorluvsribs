@@ -6,7 +6,7 @@
 
 <img align="left" img src="https://github.com/user-attachments/assets/89907708-0d8a-4681-bb01-580da113e55f" width="300" height="auto">
 <p align="right"> <br>
-<p align="left"> $\color{#F8EDED}\huge{\mathfrak{about}}$ $\color{#EBD2D5}\huge{\mathfrak{me}}$ <br>
+<p align="left"> $\color{#F8EDED}\huge{\mathfrak{𝔞𝔟𝔬𝔲𝔱}}$ $\color{#EBD2D5}\huge{\mathfrak{𝔪𝔢}}$ <br>
 $\color{#CEBDED}{\textrm{sharing}}$ $\color{#BE9ACA}{\textrm{horror}}$ $\color{#9A80AC}{\textrm{yume}}$ <br>
 $\color{#F07085}{\textrm{ribbons}}$ $\color{#905D72}{\textrm{/}}$ $\color{#C56074}{\textrm{leo ,}}$ $\color{#BC556E}{\textrm{6}}$ $\color{#A9415B}{\textrm{teen}}$ <br>
 $\color{#F8EDED}{\textrm{autistic }}$ , $\color{#EBD2D5}{\textrm{ sp / so}}$ $\color{#C99AAF}{\textrm{584}}$ <br>

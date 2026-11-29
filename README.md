@@ -6,12 +6,38 @@
 
 <img align="left" img src="https://github.com/user-attachments/assets/89907708-0d8a-4681-bb01-580da113e55f" width="300" height="auto">
 <p align="right"> <br>
-<p align="left"> $\color{#F8EDED}\huge{\textsf{about}}$ $\color{#EBD2D5}\huge{\textsf{me}}$ <br>
-$\color{#CEBDED}{\textsf{sharing}}$ $\color{#BE9ACA}{\textsf{horror}}$ $\color{#9A80AC}{\textsf{yume}}$ <br>
-$\color{#F07085}{\textsf{ribbons}}$ $\color{#905D72}{\textsf{/}}$ $\color{#C56074}{\textsf{leo ,}}$ $\color{#BC556E}{\textsf{6}}$ $\color{#A9415B}{\textsf{teen}}$ <br>
-$\color{#F8EDED}{\textsf{autistic }}$ , $\color{#EBD2D5}{\textsf{ sp / so}}$ $\color{#C99AAF}{\textsf{584}}$ <br>
-$\color{#CEBDED}{\textsf{w2i ,}}$ $\color{#BE9ACA}{\textsf{c+h ,}}$ $\color{#9A80AC}{\textsf{dnc ,}}$ $\color{#705F78}{\textsf{do not}}$ $\color{#5A576C}{\textsf{take inspo}}$ <br>
-$\color{#F07085}{\textsf{usually}}$ $\color{#ec667c}{\textsf{in}}$ $\color{#C56074}{\textsf{the}}$ $\color{#BC556E}{\textsf{UTDR}}$ $\color{#A9415B}{\textsf{area}}$<br>
+<p align="left"> <svg xmlns="http://w3.org" width="460" height="230" viewBox="0 0 460 230">
+  <style>
+    @import url('https://googleapis.com');
+    .bio { font-family: 'Mountains of Christmas', cursive; font-size: 22px; font-weight: 700; }
+    .header { font-family: 'Mountains of Christmas', cursive; font-size: 36px; font-weight: 700; }
+  </style>
+
+  <text x="10" y="38" class="header">
+    <tspan fill="#F8EDED">about </tspan><tspan fill="#EBD2D5">me</tspan>
+  </text>
+
+  <text x="10" y="72" class="bio">
+    <tspan fill="#CEBDED">sharing </tspan><tspan fill="#BE9ACA">horror </tspan><tspan fill="#9A80AC">yume</tspan>
+  </text>
+
+  <text x="10" y="104" class="bio">
+    <tspan fill="#F07085">ribbons </tspan><tspan fill="#905D72">/ </tspan><tspan fill="#C56074">leo , </tspan><tspan fill="#BC556E">6</tspan><tspan fill="#A9415B">teen</tspan>
+  </text>
+
+  <text x="10" y="136" class="bio">
+    <tspan fill="#F8EDED">autistic </tspan><tspan fill="#EBD2D5">, sp / so </tspan><tspan fill="#C99AAF">584</tspan>
+  </text>
+
+  <text x="10" y="168" class="bio">
+    <tspan fill="#CEBDED">w2i , </tspan><tspan fill="#BE9ACA">c+h , </tspan><tspan fill="#9A80AC">dnc , </tspan><tspan fill="#705F78">do not </tspan><tspan fill="#5A576C">take inspo</tspan>
+  </text>
+
+  <text x="10" y="200" class="bio">
+    <tspan fill="#F07085">usually </tspan><tspan fill="#ec667c">in </tspan><tspan fill="#C56074">the </tspan><tspan fill="#BC556E">UTDR </tspan><tspan fill="#A9415B">area</tspan>
+  </text>
+</svg>
+
    <a href="https://horrorluvsribs.straw.page/">strawpage</a> , <a href="https://horrorluvsribs.atabook.org/">ata</a> , <a href="https://en.pronouns.page/@horrorluvsribs">prns</a>
 </p>
 
